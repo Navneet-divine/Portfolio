@@ -1,6 +1,6 @@
 "use client";
 
-import { Github, Linkedin } from "lucide-react";
+import { Github, Linkedin, FileText } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 
@@ -18,6 +18,15 @@ export default function Topbar() {
         </div>
 
         <div className="flex gap-3">
+          <Link
+            href="https://drive.google.com/file/d/1jthW_nwJpnF3HleAKSLJGVpXrutoy4vv/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Resume"
+            aria-label="Resume"
+          >
+            <FileText className="text-gray-500 hover:text-gray-300" size={22} />
+          </Link>
           <Link
             href="https://github.com/Navneet-divine"
             target="_blank"

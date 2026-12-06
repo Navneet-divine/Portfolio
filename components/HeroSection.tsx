@@ -2,7 +2,7 @@
 import { TextGenerateEffect } from "./ui/text-generate-effect";
 import { cn } from "@/lib/utils";
 import { Spotlight } from "@/components/ui/Spotlight";
-import { Send } from "lucide-react";
+import { Send, FileText } from "lucide-react";
 
 export default function HeroSection() {
   const words = `Building beautiful
@@ -52,17 +52,26 @@ passion
               developer who loves tech, learning new things, and have been
               coding since the age of 15.
             </p>
-            <div className="flex justify-center pt-7">
+            <div className="flex flex-wrap justify-center gap-4 pt-7">
               <button
                 onClick={handleScroll}
-                className="md:w-60 relative inline-flex h-12 overflow-hidden rounded-lg p-[1px] focus:outline-none"
+                className="md:w-52 relative inline-flex h-12 overflow-hidden rounded-lg p-[1px] focus:outline-none"
               >
                 <span className="absolute inset-[-1000%] animate-[spin_2s_linear_infinite] bg-[conic-gradient(from_90deg_at_50%_50%,#E2CBFF_0%,#393BB2_50%,#E2CBFF_100%)]" />
-                <span className="inline-flex h-full w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-slate-950 px-3 py-1 text-sm font-medium text-white backdrop-blur-3xl">
+                <span className="inline-flex h-full w-full cursor-pointer items-center justify-center gap-2 rounded-lg bg-slate-950 px-5 py-1 text-sm font-medium text-white backdrop-blur-3xl">
                   Show my work
                   <Send className="h-4 w-4" />
                 </span>
               </button>
+              <a
+                href="https://drive.google.com/file/d/1jthW_nwJpnF3HleAKSLJGVpXrutoy4vv/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="md:w-52 inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-indigo-500/40 bg-slate-950/80 px-5 py-1 text-sm font-medium text-white backdrop-blur-3xl hover:border-indigo-400 hover:bg-slate-900 transition-colors"
+              >
+                View Resume
+                <FileText className="h-4 w-4" />
+              </a>
             </div>
           </div>
         </div>

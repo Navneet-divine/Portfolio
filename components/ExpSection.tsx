@@ -31,7 +31,7 @@ export default function ExpSection() {
       company: "App Mechanic",
       companyLink: "https://appmechanic.in/",
       type: "Full-time",
-      duration: "September 2025 - Present",
+      duration: "September 2025 - October 2026",
       location: "London, Ontario",
       description:
         "Building robust full-stack applications using the MERN stack. Developing responsive user interfaces and maintaining scalable backend solutions.",
