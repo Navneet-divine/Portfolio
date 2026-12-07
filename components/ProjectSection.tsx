@@ -21,6 +21,8 @@ export default function ProjectSection() {
         </motion.h1>
       </div>
 
+
+
       <div className="px-5 md:px-14 lg:px-32 min-[530px]:px-16">
         <ProjectCard
           image={projectOne}
